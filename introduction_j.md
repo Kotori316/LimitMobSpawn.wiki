@@ -6,6 +6,58 @@ vanillaではピースフルにしてしまうとモンスターがスポーン�
 また，トラップの建築では湧きつぶしを行い効率を上げますが，湧きつぶしは面倒ですし時間もかかります。その場合このmodでトラップ以外の部分のスポーンを阻害し湧きつぶししたのと同じ効果を得られます。
 
 # 条件の種類
+設定できる条件には以下のものがあります。
+* Position(位置)
+  * (minX, minY, minZ) -> (maxX, maxY, maxZ)の直方体の内部を指定する。
+  * 例えば(0, 0, 0) -> (16, 256, 16)で(0, 0)地点のチャンクを指定できる。
+* Dimension
+  * 通常世界(`minecraft:overworld`)
+  * ネザー(`minecraft:the_nether`)
+  * エンド(`minecraft:the_end`)
+  * その他Mobで追加されるディメンションにも対応。
+* Entity Type(エンティティ)
+  * ゾンビ(`minecraft:zombie`)
+  * スケルトン(`minecraft:skeleton`)
+  * コウモリ(`minecraft:bat`)
+  * ウシ(`minecraft:cow`)
+  * など。他modで追加されるmobにも対応。
+* Entity Classification(エンティティの種類)
+  * monster
+  * creature
+  * ambient
+  * water_creature
+  * water_ambient
+  * misc
+  * 以上の6種類のみ。
+* Spawn Reason(スポーンの原因)
+  * natural
+  * chunk_generation
+  * spawner
+  * structure
+  * breeding
+  * mob_summoned
+  * jockey
+  * event
+  * conversion
+  * reinforcement
+  * triggered
+  * bucket
+  * spawn_egg
+  * command
+  * dispenser
+  * patrol
+
+また，条件を組み合わせるためにAnd, Or, Notの条件を用意しています。
+例えば，Dimension, Position, Entity Typeを組み合わせることで，あるディメンションのある地点にこの種類のmobは湧かせないといった指定ができます。
+
+# 設定の種類
+Limit Mob Spawnには3つの設定があります。
+* Default
+* Deny
+* Force
+Defaultではスポーンを阻害せず，もともとの処理を継続します。
+Denyではスポーンを阻害します。
+Forceではスポーンを強行します。結果，普通ではわかない場所(空中や地中など)にスポーンします。明るい場所ではわかないです。
 
 # 条件の設定
 条件の設定は以下の方法で行います。
@@ -16,7 +68,7 @@ vanillaではピースフルにしてしまうとモンスターがスポーン�
 ## データパック
 データパック内に条件を記述したJsonファイルを置き，読み込ませます。
 ファイルは`(データパック名)/data/(名前空間)/limit-mob-spawn/*.json`となるように設置します。
-データパックの一例を[ここ](https://drive.google.com/drive/folders/1b4CC53iALbN7oispMMTKV_kP-88Im8Wq?usp=sharing)に公開していますので，参考にしてください。
+データパックの一例を[ここ](https://drive.google.com/file/d/1dKllWKcMzzbntWeRdm5vqLF0EbD-vGNg/view?usp=sharing)に公開していますので，参考にしてください。
 細かいJsonファイルの書き方は別ページにて説明します。
 
 ## コマンド
