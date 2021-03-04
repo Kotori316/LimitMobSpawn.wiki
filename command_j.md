@@ -47,13 +47,13 @@
   * スポーン理由を指定します。
   * 使えそうなのはSPAWNERくらい?
 
-# Quary
+# Query
 
 * `/limit-mob-spawn query`
 * `/limit-mob-spawn query (world|datapack)`
 * `/limit-mob-spawn query (world|datapack) (default|deny|force)`
 
-Quaryでは現在有効になっているルールを出力します。(world|datapack)ではワールドに保存されているルールかデータパックから読み込んだデータを選択できます。(default|deny|force)ではルールの種類を選択できます。
+Queryでは現在有効になっているルールを出力します。(world|datapack)ではワールドに保存されているルールかデータパックから読み込んだデータを選択できます。(default|deny|force)ではルールの種類を選択できます。
 
 基本的に1番目を使用すればいいです。
 
