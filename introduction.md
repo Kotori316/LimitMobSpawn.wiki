@@ -51,7 +51,7 @@ Preset rules are shown here.
 
 You can combine these rules with And, Or, Not. 
 
-Some examples are available in [this page](https://github.com/Kotori316/LimitMobSpawn/tree/master/src/test/resources/data/limit-mob-spawn/limit-mob-spawn).
+Some examples are available in [this page](https://github.com/Kotori316/LimitMobSpawn/tree/master/src/test/resources/data/limitmobspawn/limitmobspawn).
 
 # How to change setting
 
@@ -63,7 +63,9 @@ In 1.16, `<date pack name>/data/<namespace>/limit-mob-spawn/*.json`
 
 In 1.17, `<date pack name>/data/<namespace>/limitmobspawn/*.json`
 
-An example of data pack is available in [here](https://drive.google.com/file/d/1dKllWKcMzzbntWeRdm5vqLF0EbD-vGNg/view?usp=sharing).
+An example of data pack is available.
+* [1.16.5](https://drive.google.com/file/d/1dKllWKcMzzbntWeRdm5vqLF0EbD-vGNg/view?usp=sharing)
+* [1.17](https://drive.google.com/file/d/10_pWMPAv-ViA1Luz7esKiaAlLvDiwaii/view?usp=sharing)
 
 ## Command
 

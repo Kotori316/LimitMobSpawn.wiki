@@ -50,6 +50,8 @@ vanillaではピースフルにしてしまうとモンスターがスポーン�
 また，条件を組み合わせるためにAnd, Or, Notの条件を用意しています。
 例えば，Dimension, Position, Entity Typeを組み合わせることで，あるディメンションのある地点にこの種類のmobは湧かせないといった指定ができます。
 
+[GitHub](https://github.com/Kotori316/LimitMobSpawn/tree/master/src/test/resources/data/limitmobspawn/limitmobspawn)に設定ファイルの例を公開しているので参考にしてみてください。
+
 # 設定の種類
 Limit Mob Spawnには3つの設定があります。
 * Default
@@ -70,7 +72,10 @@ Forceではスポーンを強行します。結果，普通ではわかない場
 ## データパック
 データパック内に条件を記述したJsonファイルを置き，読み込ませます。
 ファイルは`(データパック名)/data/(名前空間)/limitmobspawn/*.json`となるように設置します。(1.16では`(データパック名)/data/(名前空間)/limit-mob-spawn/*.json`)
-データパックの一例を[ここ](https://drive.google.com/file/d/1dKllWKcMzzbntWeRdm5vqLF0EbD-vGNg/view?usp=sharing)に公開していますので，参考にしてください。
+データパックの一例を公開していますので，参考にしてください。
+
+* [1.16.5](https://drive.google.com/file/d/1dKllWKcMzzbntWeRdm5vqLF0EbD-vGNg/view?usp=sharing)
+* [1.17](https://drive.google.com/file/d/10_pWMPAv-ViA1Luz7esKiaAlLvDiwaii/view?usp=sharing)
 細かいJsonファイルの書き方は別ページにて説明します。
 
 ## コマンド
