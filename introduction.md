@@ -2,7 +2,7 @@
 
 This mod can "limit" the mob spawning. The rule is represented as a combination of preset rules with some parameter changes.
 
-Peaceful is effective way to remove hostile mobs, but it affect not only mob spawning but also the game balance such as regeneration. This mod can change only mob spawning, and it can affect non hostile mobs such as bat, fish, and so on.
+Peaceful is an effective way to remove hostile mobs, but it affects not only mob spawning but also the game balance such as regeneration. This mod can change only mob spawning, and it can affect non-hostile mobs such as bat, fish, and so on.
 
 # Rules
 
@@ -30,18 +30,18 @@ Preset rules are shown here.
   * misc
 * Spawn Reason
   * natural
-  * chunk_generation
+  * chunk\_generation
   * spawner
   * structure
   * breeding
-  * mob_summoned
+  * mob\_summoned
   * jockey
   * event
   * conversion
   * reinforcement
   * triggered
   * bucket
-  * spawn_egg
+  * spawn\_egg
   * command
   * dispenser
   * patrol
@@ -60,10 +60,13 @@ Some examples are available in [this page](https://github.com/Kotori316/LimitMob
 Place Json in data pack.
 
 In 1.16, `<date pack name>/data/<namespace>/limit-mob-spawn/*.json`
+
 In 1.17, `<date pack name>/data/<namespace>/limitmobspawn/*.json`
 
 An example of data pack is available in [here](https://drive.google.com/file/d/1dKllWKcMzzbntWeRdm5vqLF0EbD-vGNg/view?usp=sharing).
 
 ## Command
 
-You can use `/limitmobspawn`(in 1.16, `limit-mob-spawn`) commands. See the suggestion for command execution.
+You can use `/limitmobspawn`(in 1.16, `/limit-mob-spawn`) commands. See the suggestion for command execution.
+
+In default, executing commands requires permission(cheating). It can be changed in config generated in each save data directory.

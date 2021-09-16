@@ -8,13 +8,18 @@
 
 それぞれのコマンドで設定の種類(default, deny, force)を選べます。
 
+1.16では`/limit-mob-spawn`から始まります。1.17では`/limitmobspawn`に変更されました。
+以下では1.17基準でコマンドの例を示しているので，1.16を使用している方は読み替えてください。
+
 # Add 
-`/limit-mob-spawn add (default|deny|force) <rule>`
+`/limitmobspawn add (default|deny|force) <rule>`
 
 新たなルールを追加します。コマンドを実行したワールドのすべてのディメンションに追加されます。
 
 `<rule>`には具体的なルールを入れます。実装されているのは以下のものです。
 
+* All
+  * どんなときもTrueとなるルールです。
 * And
   * `and[<rule1>, <rule2>...]`
   * それぞれの条件をANDで結合します。ルール1かつルール2といった場合に使用します。
@@ -32,7 +37,6 @@
     * `position[minX=-15,maxX=26,minY=36,maxY=90,minZ=36,maxZ=48]`
 * Dimension
   * `dimension[dim=?]`
-  * ディメンションを指定します。内部の仕様により補完が出てきません。
   * 例:
     * `dimentsion[dim=overworld]`
     * `dimension[dim=minecraft:the_end]`
@@ -46,12 +50,18 @@
   * `spawn_reason[spawn_reason=?]`
   * スポーン理由を指定します。
   * 使えそうなのはSPAWNERくらい?
+* Biome
+  * `biome[biome=?]`
+  * バイオームを指定します
+* Biome Category
+  * `category[category=?]`
+  * バイオームのカテゴリーを指定します。バイオームを一括で指定するようなものです。
 
 # Query
 
-* `/limit-mob-spawn query`
-* `/limit-mob-spawn query (world|datapack)`
-* `/limit-mob-spawn query (world|datapack) (default|deny|force)`
+* `/limitmobspawn query`
+* `/limitmobspawn query (world|datapack)`
+* `/limitmobspawn query (world|datapack) (default|deny|force)`
 
 Queryでは現在有効になっているルールを出力します。(world|datapack)ではワールドに保存されているルールかデータパックから読み込んだデータを選択できます。(default|deny|force)ではルールの種類を選択できます。
 
@@ -59,6 +69,6 @@ Queryでは現在有効になっているルールを出力します。(world|da
 
 # Remove
 
-`/limit-mob-spawn remove (default|deny|force)`
+`/limitmobspawn remove (default|deny|force)`
 
 指定した条件のルールをすべて削除します。ワールドに保存されているルールが対象で，データパックのルールは影響を受けません。

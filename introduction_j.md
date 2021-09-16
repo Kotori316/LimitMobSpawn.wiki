@@ -25,17 +25,17 @@ vanillaではピースフルにしてしまうとモンスターがスポーン�
   * monster
   * creature
   * ambient
-  * water_creature
-  * water_ambient
+  * water\_creature
+  * water\_ambient
   * misc
   * 以上の6種類のみ。
 * Spawn Reason(スポーンの原因)
   * natural
-  * chunk_generation
+  * chunk\_generation
   * spawner
   * structure
   * breeding
-  * mob_summoned
+  * mob\_summoned
   * jockey
   * event
   * conversion
@@ -69,13 +69,13 @@ Forceではスポーンを強行します。結果，普通ではわかない場
 
 ## データパック
 データパック内に条件を記述したJsonファイルを置き，読み込ませます。
-ファイルは`(データパック名)/data/(名前空間)/limit-mob-spawn/*.json`となるように設置します。
+ファイルは`(データパック名)/data/(名前空間)/limitmobspawn/*.json`となるように設置します。(1.16では`(データパック名)/data/(名前空間)/limit-mob-spawn/*.json`)
 データパックの一例を[ここ](https://drive.google.com/file/d/1dKllWKcMzzbntWeRdm5vqLF0EbD-vGNg/view?usp=sharing)に公開していますので，参考にしてください。
 細かいJsonファイルの書き方は別ページにて説明します。
 
 ## コマンド
-**コマンドの実行にはチート権限が必要です**
+**コマンドの実行にはチート権限が必要です。**ワールドごとにコンフィグが生成されるので，そこで変更することもできます。
 
-`/limit-mob-spawn`コマンドから条件の追加(add)，削除(remove)，確認(query)ができます。補完を出すようにしているので，それに従って入力することでミスを減らせます。
+`/limitmobspawn`コマンド(1.16では`/limit-mob-spawn`)から条件の追加(add)，削除(remove)，確認(query)ができます。補完を出すようにしているので，それに従って入力することでミスを減らせます。
 
 詳細は[こちら](https://github.com/Kotori316/LimitMobSpawn/wiki/command_j)。
