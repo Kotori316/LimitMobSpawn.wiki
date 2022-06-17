@@ -1,6 +1,6 @@
 Welcome to the LimitMobSpawn wiki!
 
-[![](http://cf.way2muchnoise.eu/versions/limit-mob-spawn.svg)](https://www.curseforge.com/minecraft/mc-mods/limit-mob-spawn)
+[![](https://cf.way2muchnoise.eu/versions/449932.svg)](https://www.curseforge.com/minecraft/mc-mods/limit-mob-spawn)
 
 Download: https://www.curseforge.com/minecraft/mc-mods/limit-mob-spawn
 

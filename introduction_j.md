@@ -15,6 +15,14 @@ vanillaではピースフルにしてしまうとモンスターがスポーン�
   * ネザー(`minecraft:the_nether`)
   * エンド(`minecraft:the_end`)
   * その他Mobで追加されるディメンションにも対応。
+* Biome
+  * 平原(`minecraft:plains`)
+  * ジャングル(`minecraft:jungle`)
+  * など
+* Light Level
+  * Layerと明るさを指定
+  * Layerは太陽の明るさか，光源を含む明るさかを指定
+  * 実際の明るさが指定した明るさ以上であるとスポーンしなくなる。
 * Entity Type(エンティティ)
   * ゾンビ(`minecraft:zombie`)
   * スケルトン(`minecraft:skeleton`)
@@ -79,8 +87,21 @@ Forceではスポーンを強行します。結果，普通ではわかない場
 細かいJsonファイルの書き方は別ページにて説明します。
 
 ## コマンド
-**コマンドの実行にはチート権限が必要です。**ワールドごとにコンフィグが生成されるので，そこで変更することもできます。
+**コマンドの実行にはチート権限が必要です**。ワールドごとにコンフィグが生成されるので，そこで変更することもできます。
 
 `/limitmobspawn`コマンド(1.16では`/limit-mob-spawn`)から条件の追加(add)，削除(remove)，確認(query)ができます。補完を出すようにしているので，それに従って入力することでミスを減らせます。
 
 詳細は[こちら](https://github.com/Kotori316/LimitMobSpawn/wiki/command_j)。
+
+# カテゴリーごとのスポーン数の制限
+
+もともとMinecraftにはエンティティの種類ごとにスポーンする数の上限が定められています。
+このModではその制限値を任意に変更できる仕組みを実装しています。
+(現状エンティティの種類ごとの制限のみ実装してあります)
+
+## コマンド
+
+`/limitmobspawn category_limit set <category> <limit>`
+
+現状の設定を確認したい場合は
+`/limitmobspawn category_limit query`

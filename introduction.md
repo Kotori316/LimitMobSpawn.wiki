@@ -21,6 +21,19 @@ Preset rules are shown here.
   * `minecraft:bat`
   * `minecraft:cow`
   * And so on. You can set mobs added by their mods.
+* Biome
+  * Plain(`minecraft:plains`)
+  * Jungle(`minecraft:jungle`)
+  * and others.
+* Light Level
+  * Layer and Level
+  * Layer is one of SKY, BLOCK.
+    * SKY means the light level from sunlight.
+    * BLOCK means the light level from sunlight and Blocks such as Torch and Glowstone.
+  * If the specified level is the light level or over, the spawn is denied.
+    * The rule has 10 and actual level is 10, then mobs won't spawn.
+    * The rule has 10 and actual level is 12, then mobs won't spawn.
+    * The rule has 10 and actual level is 9, then mobs **will** spawn.
 * Entity Classification
   * monster
   * creature
@@ -72,3 +85,9 @@ An example of data pack is available.
 You can use `/limitmobspawn`(in 1.16, `/limit-mob-spawn`) commands. See the suggestion for command execution.
 
 In default, executing commands requires permission(cheating). It can be changed in config generated in each save data directory.
+
+## Limitation of number of mobs by entity category
+
+`/limitmobspawn category_limit set <category> <limit>`
+
+Try this in flat world at night. The default limit of Monsters is 80. If you change it to 200, the number of Monsters will suddenly increase.
